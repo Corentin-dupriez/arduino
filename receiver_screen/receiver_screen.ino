@@ -110,6 +110,7 @@ void setup() {
 }
 
 void loop() {
+  Serial.println("Hello");
   // put your main code here, to run repeatedly:
   if (irrecv.decode()){
     clear_display();
